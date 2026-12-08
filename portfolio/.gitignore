@@ -1,0 +1,5 @@
+# Video files stay local and in the published portfolio, not in git
+*.mp4
+*.MP4
+*.mov
+*.MOV

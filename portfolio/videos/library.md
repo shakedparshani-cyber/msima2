@@ -3,6 +3,7 @@ Rules:
 - Empty fields stay [NEEDS INFO]. Never guess.
 - "Real results" holds only numbers or quotes I gave, with their source.
 - Check "Can I name the client publicly" before using any client name.
+- Portfolio caption under each video = title + video type only, e.g. "ריל מוצר – הומוריסטי". No praise or adjectives about the work (smart, funny, creative); the viewer judges.
 
 ## Entry template (copy per video)
 
@@ -22,13 +23,37 @@ Rules:
 ## Videos
 
 ## מנעול חכם – קונטרול
-- **Link / file:** https://www.instagram.com/reel/Dfunu5FIH0M/
+- **Link / file:** https://www.instagram.com/reel/Dfunu5FIH0M/ · output/portfolio/media/lock.mp4 (19 שניות, לאורך)
 - **Field / industry:** בית חכם / מנעולים חכמים [לאשר]
-- **Video type:** Reel, סרטון מוצר הומוריסטי עם הסבר על המוצר
+- **Video type:** ריל מוצר – הומוריסטי
 - **Made for:** קונטרול
 - **Purpose:** [NEEDS INFO]
 - **What is in it:** קריאייטיב חכם והומוריסטי, עם הסבר על המנעול החכם.
 - **Real results:** 4,669 צפיות (מקור: שקד, בצ'אט)
 - **Can I name the client publicly?** [NEEDS INFO]
+- **Strength (1-5):** [NEEDS INFO]
+- **Notes:**
+
+## נעליים – מלודי
+- **Link / file:** output/portfolio/media/shoes.mp4 (23 שניות, לרוחב)
+- **Field / industry:** אופנה ולייף-סטייל
+- **Video type:** ריל מוצר – אופנה
+- **Made for:** מלודי
+- **Purpose:** [NEEDS INFO]
+- **What is in it:** סרטון לנעליים של מלודי. [NEEDS INFO: מה רואים בסרטון]
+- **Real results:** 6,449 צפיות (מקור: שקד, בצ'אט)
+- **Can I name the client publicly?** [NEEDS INFO]
+- **Strength (1-5):** [NEEDS INFO]
+- **Notes:**
+
+## מחפשים בית
+- **Link / file:** output/portfolio/media/house.mp4 (48 שניות, לאורך)
+- **Field / industry:** חיים אישיים
+- **Video type:** ריל – הומור מהיומיום
+- **Made for:** פרויקט אישי
+- **Purpose:** [NEEDS INFO]
+- **What is in it:** סרטון הומור: שקד ובעלה מחפשים בית.
+- **Real results:** 7,137 צפיות (מקור: שקד, בצ'אט)
+- **Can I name the client publicly?** לא רלוונטי (פרויקט אישי)
 - **Strength (1-5):** [NEEDS INFO]
 - **Notes:**

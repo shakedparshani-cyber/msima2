@@ -6,105 +6,165 @@
 <title>שקד סלטר – תיק עבודות</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Karantina:wght@700&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,400&family=Caveat:wght@600&family=Heebo:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: a creator's showreel, playful and confident
-   IDEA a wall of vertical reels, each one a phone you can press play on
-   PICTURE the lead reel in a large phone frame, beside the name
-   COLOUR tomato red field, deep ink, sunny yellow for play and the ask
-   TYPE Karantina (condensed Hebrew display) + Rubik
-   LAYOUT laptop: name and bio right, phone left; phone: name, phone, bio */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15101d);--ink:light-dark(#1b1530,#f4f0fa);--soft:light-dark(#5b5470,#b9b0c9);--hot:light-dark(#ff4b2b,#e23a1c);--sun:#ffd400;--card:light-dark(#f6f3f9,#211a2c);--line:light-dark(#e4dfeb,#342b42)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
+/* VOICE occasion: a creator's portfolio, airy and confident, from Shaked's own cover
+   IDEA the cover of a printed portfolio: sky photo on top, name set like a magazine masthead below
+   PICTURE Shaked against the sky, large, with "תיק עבודות" across the sky beside her
+   COLOUR sky blue field, white, black ink, butter yellow for play buttons and results
+   TYPE Heebo light (Hebrew) + Bodoni Moda italic (the name) + Caveat (the date pill)
+   LAYOUT laptop: title | photo | date across the sky, name band under; phone: title, date, photo, name */
+:root{color-scheme:light;--bg:#ffffff;--ink:#111111;--soft:#555a60;--sky1:#9fc6d9;--sky2:#c5d7e0;--sky:#b9d1dd;--butter:#f3e3a0;--cream:#f6eedb;--cream2:#efe3c6;--line:#e3e6e8}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:17px/1.6 Rubik,"Segoe UI",Arial,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Karantina,Rubik,sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+body{background:var(--bg);color:var(--ink);font:300 17px/1.65 Heebo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
 p{margin:0}
 a{color:inherit}
-.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin-inline:auto}
-.hero{background:var(--hot);color:#fff}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,72px);align-items:center}
-.hero h1{font-size:clamp(76px,12vw,148px);letter-spacing:-.01em}
-.role{font-size:clamp(19px,2.2vw,24px);font-weight:500;margin-top:8px}
-.bio{margin-top:24px;display:grid;gap:14px;max-width:58ch}
-.bio p:first-child{font-size:clamp(18px,1.9vw,21px);font-weight:700}
-.fields{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;padding:0;list-style:none}
-.fields li{background:rgb(255 255 255 / .16);border:1px solid rgb(255 255 255 / .35);border-radius:999px;padding:6px 14px;font-size:15px}
-.cta{display:inline-flex;align-items:center;gap:10px;margin-top:28px;background:var(--sun);color:#1b1530;font-weight:700;text-decoration:none;border-radius:999px;padding:12px 24px;min-height:48px;font-size:17px}
-.cta:hover{filter:brightness(1.05)}
-.cta:focus-visible,.play:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.stage{display:grid;justify-items:center;gap:16px}
-.phone{width:min(300px,100%);aspect-ratio:9/19;background:#111;border-radius:42px;padding:12px;box-shadow:0 0 0 2px #2a2a2a inset,18px 22px 0 rgb(0 0 0 / .18);position:relative}
-.phone::before{content:"";position:absolute;top:20px;left:50%;translate:-50% 0;width:34%;height:22px;background:#111;border-radius:0 0 14px 14px;z-index:2}
-.screen{width:100%;height:100%;border-radius:32px;overflow:hidden;background:#000;position:relative}
+.sky{background:linear-gradient(180deg,var(--sky1),var(--sky2));padding-inline:max(5vw,16px);overflow:hidden}
+.cover{max-width:1240px;margin-inline:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr);align-items:start;gap:16px}
+.cover h1{font-size:clamp(52px,7.6vw,112px);letter-spacing:-.02em;padding-top:clamp(36px,5vw,72px)}
+.cover .photo{align-self:end;display:flex;justify-content:center}
+.cover img{display:block;width:100%;max-width:620px;height:auto;margin-top:clamp(12px,2vw,28px);-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+.date{justify-self:end;margin-top:clamp(40px,5.5vw,80px);font:600 clamp(22px,2.4vw,32px)/1 Caveat,cursive;border:3px solid var(--ink);border-radius:999px;padding:12px 30px 10px;white-space:nowrap;direction:ltr}
+.name{display:flex;align-items:center;justify-content:center;gap:clamp(14px,2.5vw,36px);flex-wrap:wrap}
+.name .en{font:italic 400 clamp(46px,8.4vw,120px)/1 "Bodoni Moda",Didot,"Times New Roman",serif;letter-spacing:.02em;direction:ltr;text-align:center}
+.name .he{font-size:clamp(24px,3vw,40px);line-height:1.05}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;border-top:1px solid var(--line)}
+.role{font-size:clamp(24px,2.6vw,32px);font-weight:400;line-height:1.25}
+.bio{margin-top:16px;max-width:58ch}
+h2{font-size:clamp(40px,5.4vw,68px);letter-spacing:-.02em}
+.fields{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:0}
+.hint{color:var(--soft);margin-top:8px}
+.fields li{border-bottom:1px solid var(--line)}
+.fields a{display:flex;align-items:center;gap:16px;padding:12px 8px;min-height:48px;text-decoration:none;border-radius:12px}
+.fields a::after{content:"←";margin-inline-start:auto;font-size:20px}
+.fields a:hover,.fields a:focus-visible{background:var(--sky)}
+.fields a:focus-visible{outline:2px solid var(--ink)}
+.fields b{font-weight:600}
+.fields span{color:var(--soft);font-size:15px;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chip{border:1.5px solid var(--ink);border-radius:999px;padding:8px 18px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;font-size:16px;background:rgb(255 255 255 / .5)}
+.chip[aria-current=true]{background:var(--butter);font-weight:600}
+.chip:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.work .empty{border-color:#6f8ea0;color:#2d3a42}
+.cta{display:inline-flex;align-items:center;margin-top:28px;border:2px solid var(--ink);color:var(--ink);font-weight:400;text-decoration:none;border-radius:999px;padding:10px 26px;min-height:48px;font-size:18px;background:var(--butter)}
+.cta:hover{background:#ecd77f}
+.cta:focus-visible,.play:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.work{background:var(--sky)}
+.work .sub{color:#2d3a42;margin-top:6px}
+.reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:40px;margin-top:36px}
+.reel{display:grid;gap:14px;justify-items:center}
+.phone{width:min(270px,100%);aspect-ratio:9/19;background:#111;border-radius:40px;padding:11px;position:relative;box-shadow:0 24px 40px -24px rgb(20 40 60 / .45)}
+.reel.wide{grid-column:span 2}
+.reel.wide .phone{width:min(560px,100%);aspect-ratio:19/9}
+.reel.wide .phone::before{top:50%;left:19px;translate:0 -50%;width:20px;height:34%;border-radius:0 14px 14px 0}
+@media(max-width:600px){.reel.wide{grid-column:auto}}
+.phone::before{content:"";position:absolute;top:19px;left:50%;translate:-50% 0;width:34%;height:20px;background:#111;border-radius:0 0 14px 14px;z-index:2}
+.screen{width:100%;height:100%;border-radius:30px;overflow:hidden;background:#000;position:relative}
 .screen video{width:100%;height:100%;object-fit:cover;display:block}
-.poster{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:14px;background:linear-gradient(160deg,#3a2350,#1b1530 70%);color:#fff;text-align:center;padding:24px}
-.play{width:84px;height:84px;border-radius:50%;background:var(--sun);display:grid;place-items:center;border:0}
-.play svg{width:34px;height:34px;margin-inline-start:6px}
-.poster small{font-size:14px;opacity:.8}
-.cap{text-align:center;color:#fff;max-width:300px}
-.cap h3{font-size:34px}
-.cap .type{font-size:15px;opacity:.9}
-.cap .res{display:inline-block;margin-top:8px;background:#1b1530;color:var(--sun);font-weight:700;border-radius:999px;padding:4px 14px;font-size:15px;white-space:nowrap}
-.cap .what{font-size:15px;margin-top:8px}
-h2{font-size:clamp(44px,6vw,64px)}
-.sub{color:var(--soft);margin-top:6px}
-.reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:32px;margin-top:32px}
-.reel{display:grid;gap:12px;justify-items:center}
-.reel .phone{width:min(240px,100%)}
-.reel .cap{color:var(--ink)}
-.reel .cap .res{background:var(--hot);color:#fff}
-.steps{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;position:relative}
-.steps::before{content:"";position:absolute;top:22px;inset-inline:22px;height:4px;background:var(--hot);border-radius:2px}
+.poster{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:14px;background:linear-gradient(180deg,var(--sky1),var(--sky2));color:var(--ink);text-align:center;padding:24px}
+.play{width:80px;height:80px;border-radius:50%;background:var(--butter);border:2px solid var(--ink);display:grid;place-items:center}
+.play svg{width:30px;height:30px;margin-inline-start:6px}
+.poster small{font-size:14px}
+.cap{text-align:center;max-width:280px}
+.cap h3{font:italic 400 30px/1.1 "Bodoni Moda",Heebo,serif}
+.cap .type{font-size:15px;color:#2d3a42}
+.cap .what{font-size:15px;margin-top:6px}
+.cap .res{display:inline-block;margin-top:10px;background:var(--butter);border:1.5px solid var(--ink);border-radius:999px;padding:3px 14px;font-size:15px;font-weight:400;white-space:nowrap}
+.steps{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;position:relative}
+.steps::before{content:"";position:absolute;top:27px;inset-inline:28px;border-top:2px dashed var(--ink)}
 .steps li{position:relative;display:grid;gap:8px;align-content:start}
-.dot{width:48px;height:48px;border-radius:50%;background:var(--bg);border:4px solid var(--hot);display:grid;place-items:center;position:relative}
-.dot svg{width:22px;height:22px;stroke:var(--hot);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.steps h3{font-size:30px}
+.dot{width:56px;height:56px;border-radius:50%;background:var(--bg);border:2px solid var(--ink);display:grid;place-items:center}
+.dot svg{width:24px;height:24px;stroke:var(--ink);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.steps h3{font-size:26px;font-weight:400}
 .steps p{color:var(--soft);font-size:16px}
-.turn{margin-top:32px;display:inline-flex;gap:10px;align-items:baseline;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 20px;flex-wrap:wrap}
-.turn b{font-family:Karantina,Rubik,sans-serif;font-size:36px;line-height:1;color:var(--hot);white-space:nowrap}
-.close{background:#1b1530;color:#fff}
+.turn{margin-top:36px;display:inline-flex;gap:10px;align-items:baseline;flex-wrap:wrap;border:2px solid var(--ink);border-radius:999px;padding:10px 24px}
+.turn b{font-weight:600;white-space:nowrap}
+.close{background:linear-gradient(180deg,var(--sky2),var(--sky1))}
 .close .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:center}
-.close h2{font-size:clamp(48px,7vw,84px)}
-.contacts{list-style:none;padding:0;margin:0;display:grid;gap:12px}
-.contacts li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid rgb(255 255 255 / .18);padding-bottom:12px;flex-wrap:wrap}
-.contacts span{opacity:.7}
-.contacts a,.contacts b{font-weight:500;direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}
-.missing{background:var(--sun);color:#1b1530;border-radius:6px;padding:2px 8px;font-size:14px;font-weight:700}
-@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}.steps::before{display:none}}
-@media(max-width:720px){.hero .wrap,.close .wrap{grid-template-columns:minmax(0,1fr)}.stage{order:2}.hero .intro{display:contents}.hero h1{order:0}.role{order:1}.bio,.fields,.cta{order:3}}
-@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}.phone{width:min(260px,100%)}}
-@media(prefers-reduced-motion:no-preference){.play{transition:transform .2s}.play:hover{transform:scale(1.08)}}
+.close h2{font-size:clamp(44px,6.4vw,84px)}
+.close p{margin-top:12px;font-size:19px}
+.contacts{list-style:none;padding:0;margin:0;display:grid}
+.contacts li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid rgb(0 0 0 / .2);padding:12px 0;flex-wrap:wrap}
+.contacts a,.contacts b{font-weight:400;direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}
+.missing{background:var(--butter);border:1.5px solid var(--ink);border-radius:6px;padding:1px 8px;font-size:14px}
+.choose{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding-top:0}
+.opt{display:grid;gap:10px;align-content:start;text-decoration:none;color:var(--ink);border:2px solid var(--ink);border-radius:28px;padding:clamp(22px,3vw,36px);min-height:44px}
+.opt h2{font-size:clamp(34px,4.4vw,56px)}
+.opt span{font-size:17px}
+.opt .go{font-weight:600;margin-top:6px}
+.opt.biz{background:var(--sky)}
+.opt.bride{background:var(--cream)}
+.opt:hover{translate:0 -3px}
+.opt:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+body.brides{background:var(--cream)}
+body.brides .close{background:var(--cream2)}
+.bhead{text-align:center;display:grid;gap:18px;justify-items:center}
+.bhead .back{justify-self:start;text-decoration:none;border:1.5px solid var(--ink);border-radius:999px;padding:8px 18px;font-size:16px}
+.bhead h1{font-size:clamp(64px,11vw,150px);letter-spacing:-.02em}
+.bhead .en{font:italic 400 clamp(28px,4vw,52px)/1 "Bodoni Moda",Didot,"Times New Roman",serif;direction:ltr}
+.bhead p{max-width:52ch;font-size:19px}
+.brides .missing{display:inline-block;margin-top:6px}
+.bwork{border-top:1px solid #d9cba8}
+.empty{margin-top:28px;border:2px dashed #b9a777;border-radius:28px;padding:40px 24px;text-align:center;color:#6b5d3c}
+@media(max-width:720px){.choose{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.opt{transition:translate .2s}}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}.steps::before{display:none}}
+@media(max-width:720px){
+.cover{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"t d" "p p"}
+.cover h1{grid-area:t}.date{grid-area:d}.cover .photo{grid-area:p}
+.about,.close .wrap{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}.date{padding:8px 18px 6px;margin-top:44px}}
+@media(prefers-reduced-motion:no-preference){.play{transition:transform .2s}.reel:hover .play{transform:scale(1.08)}}
 </style>
 </head>
 <body>
 
-<header class="band hero">
-  <div class="wrap">
-    <div class="intro">
-      <h1>שקד סלטר</h1>
-      <p class="role">שחקנית, יוצרת תוכן (UGC) ומנהלת סושיאל</p>
-      <div class="bio">
-        <p>אני מביאה לעסקים קריאייטיב מקורי וניסיון אמיתי במשחק, בימוי וכתיבה (מכללת ספיר).</p>
-        <p>אני ממציאה רעיון מאפס, כותבת תסריט, משחקת דמויות ורגעים מהיומיום ועורכת בקצב מהיר שתופס את תשומת הלב כבר בשנייה הראשונה.</p>
-      </div>
-      <ul class="fields">
-        <li>לייף-סטייל ושינה</li><li>ביוטי ותכשיטים</li><li>קולינריה וקמעונאות</li><li>אופנה ועסקים מקומיים</li><li>מוצרים חכמים לבית</li>
-      </ul>
-      <a class="cta" href="#contact">בואו נדבר</a>
+<div id="biz">
+<header>
+  <div class="sky">
+    <div class="cover">
+      <h1>תיק עבודות</h1>
+      <div class="photo"><img src="hero.jpg" alt="שקד סלטר על רקע שמיים, ידיים משוכלות מעל הראש" width="570" height="468"></div>
+      <span class="date">2024–2027</span>
     </div>
-    <div class="stage" id="lead"></div>
   </div>
+  <div class="band name">
+    <span class="en">SHAKED SALTER</span>
+    <span class="he">יוצרת<br>תוכן</span>
+  </div>
+  <nav class="band choose" aria-label="מה אני עושה">
+    <a class="opt biz" href="#about"><h2>תוכן לעסקים</h2><span>סרטוני UGC וניהול סושיאל.</span><span class="go">לעבודות ←</span></a>
+    <a class="opt bride" href="#brides"><h2>סושיאל כלות</h2><span>תוכן לסושיאל מהיום הגדול.</span><span class="go">לעמוד הכלות ←</span></a>
+  </nav>
 </header>
 
-<section class="band" id="more" hidden>
+<section class="band" id="about">
+  <div class="wrap about">
+    <div>
+      <p class="role">שחקנית, יוצרת תוכן (UGC) ומנהלת סושיאל.</p>
+      <p class="bio">אני מביאה לעסקים קריאייטיב מקורי וניסיון אמיתי במשחק, בימוי וכתיבה (מכללת ספיר). אני ממציאה רעיון מאפס, כותבת תסריט, משחקת דמויות ורגעים מהיומיום ועורכת בקצב מהיר שתופס את תשומת הלב כבר בשנייה הראשונה.</p>
+      <a class="cta" href="#contact">בואו נדבר</a>
+    </div>
+    <div>
+      <h2>תחומים שעבדתי בהם</h2>
+      <p class="hint">בחרו תחום כדי לראות רק את הסרטונים שלו.</p>
+      <ul class="fields" id="fields"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="band work" id="work">
   <div class="wrap">
-    <h2>עוד עבודות</h2>
+    <h2>עבודות</h2>
     <p class="sub">לחצו פליי על כל סרטון.</p>
+    <nav class="chips" id="chips" aria-label="סינון לפי תחום"></nav>
     <div class="reels" id="reels"></div>
+    <div class="empty" id="none" hidden>עוד אין כאן סרטונים מהתחום הזה. <a href="#work">לכל העבודות</a></div>
   </div>
 </section>
 
@@ -120,12 +180,31 @@ h2{font-size:clamp(44px,6vw,64px)}
     <p class="turn">הסרטון מוכן תוך <b>3–5 ימי עסקים</b> מהצילום או מקבלת המוצר.</p>
   </div>
 </section>
+</div>
+
+<div id="brides" hidden>
+  <header class="band">
+    <div class="wrap bhead">
+      <a class="back" href="#biz">→ חזרה לתיק העבודות</a>
+      <h1>סושיאל כלות</h1>
+      <span class="en">by Shaked Salter</span>
+      <p>תוכן לסושיאל מהיום הגדול.</p>
+      <span class="missing">NEEDS INFO: מה כלול בשירות ואיך הוא עובד</span>
+    </div>
+  </header>
+  <section class="band bwork">
+    <div class="wrap">
+      <h2>מהחתונות</h2>
+      <div class="empty">סרטונים מחתונות יתווספו כאן.</div>
+    </div>
+  </section>
+</div>
 
 <footer class="band close" id="contact">
   <div class="wrap">
     <div>
       <h2>רוצים לעבוד יחד?</h2>
-      <p style="margin-top:12px;font-size:19px">שלחו לי הודעה בוואטסאפ ונקבע שיחה קצרה.</p>
+      <p>שלחו לי הודעה בוואטסאפ ונקבע שיחה קצרה.</p>
     </div>
     <ul class="contacts">
       <li><span>וואטסאפ</span><b class="missing">NEEDS INFO: מספר טלפון</b></li>
@@ -141,21 +220,62 @@ h2{font-size:clamp(44px,6vw,64px)}
   // Videos from videos/library.md. src: the MP4 served beside this page (empty until the file is added).
   // Client names stay out until "Can I name the client publicly" is yes in the library.
   const videos = [
-    { title: "מנעול חכם", type: "ריל מוצר הומוריסטי", what: "קריאייטיב חכם ומצחיק, עם הסבר על המוצר.", res: "4,669 צפיות", src: "" }
+    // Caption rule: title + video type only (e.g. "ריל מוצר – הומוריסטי"). No praise; viewers judge for themselves.
+    { title: "מחפשים בית", field: "personal", type: "ריל – הומור מהיומיום", res: "7,137 צפיות", src: "media/house.mp4", poster: "media/house.jpg" },
+    { title: "נעליים", field: "fashion", type: "ריל מוצר – אופנה", res: "6,449 צפיות", src: "media/shoes.mp4", poster: "media/shoes.jpg", wide: true },
+    { title: "מנעול חכם", field: "home", type: "ריל מוצר – הומוריסטי", res: "4,669 צפיות", src: "media/lock.mp4", poster: "media/lock.jpg" }
+  ];
+  // Each id is also a link: add #beauty (etc.) to the page address to open it already filtered.
+  const fields = [
+    { id: "lifestyle", name: "לייף-סטייל ושינה" },
+    { id: "beauty", name: "ביוטי ותכשיטים" },
+    { id: "food", name: "קולינריה וקמעונאות" },
+    { id: "fashion", name: "אופנה ועסקים מקומיים" },
+    { id: "home", name: "מוצרים חכמים לבית" },
+    { id: "personal", name: "חיים אישיים" }
   ];
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
-  const playIcon = '<svg viewBox="0 0 24 24" fill="#1b1530"><path d="M6 4l14 8-14 8z"/></svg>';
+  const playIcon = '<svg viewBox="0 0 24 24" fill="#111"><path d="M6 4l14 8-14 8z"/></svg>';
   const screen = v => v.src
-    ? `<video src="${esc(v.src)}" controls playsinline preload="metadata"></video>`
+    ? `<video src="${esc(v.src)}"${v.poster ? ` poster="${esc(v.poster)}"` : ""} controls playsinline preload="metadata"></video>`
     : `<div class="poster"><span class="play" aria-hidden="true">${playIcon}</span><small>קובץ הווידאו יתווסף כאן</small></div>`;
-  const card = v => `<div class="phone"><div class="screen">${screen(v)}</div></div>
-    <div class="cap"><h3>${esc(v.title)}</h3><p class="type">${esc(v.type)}</p>${v.what ? `<p class="what">${esc(v.what)}</p>` : ""}${v.res ? `<span class="res">${esc(v.res)}</span>` : ""}</div>`;
-  document.getElementById("lead").innerHTML = card(videos[0]);
-  const rest = videos.slice(1);
-  if (rest.length) {
-    document.getElementById("reels").innerHTML = rest.map(v => `<article class="reel">${card(v)}</article>`).join("");
-    document.getElementById("more").hidden = false;
-  }
+  const card = v => `<article class="reel${v.wide ? " wide" : ""}"><div class="phone"><div class="screen">${screen(v)}</div></div>
+    <div class="cap"><h3>${esc(v.title)}</h3><p class="type">${esc(v.type)}</p>${v.res ? `<span class="res">${esc(v.res)}</span>` : ""}</div></article>`;
+  const count = id => videos.filter(v => v.field === id).length;
+  const many = n => n === 1 ? "סרטון אחד" : n + " סרטונים";
+  document.getElementById("fields").innerHTML = fields.map(f => {
+    const n = count(f.id);
+    return `<li><a href="#${f.id}"><b>${esc(f.name)}</b><span>${n ? many(n) : ""}</span></a></li>`;
+  }).join("");
+  const chips = document.getElementById("chips"), reels = document.getElementById("reels"), none = document.getElementById("none"), work = document.getElementById("work");
+  chips.innerHTML = `<a class="chip" href="#work" data-f="all">הכול</a>` +
+    fields.filter(f => count(f.id)).map(f => `<a class="chip" href="#${f.id}" data-f="${f.id}">${esc(f.name)}</a>`).join("");
+  let cur = "all";
+  const render = () => {
+    const list = cur === "all" ? videos : videos.filter(v => v.field === cur);
+    reels.innerHTML = list.map(card).join("");
+    none.hidden = list.length > 0;
+    for (const c of chips.children) c.setAttribute("aria-current", c.dataset.f === cur ? "true" : "false");
+  };
+  render();
+
+  // #brides shows the cream brides page; #contact keeps whichever page is open.
+  const biz = document.getElementById("biz"), brides = document.getElementById("brides");
+  const show = () => {
+    const h = location.hash;
+    if (h === "#contact") return;
+    const isBride = h === "#brides";
+    const was = !brides.hidden;
+    biz.hidden = isBride;
+    brides.hidden = !isBride;
+    document.body.classList.toggle("brides", isBride);
+    if (isBride !== was || h === "#biz") window.scrollTo(0, 0);
+    const id = h.slice(1);
+    if (fields.some(f => f.id === id)) { cur = id; render(); work.scrollIntoView(); }
+    else if (id === "work" && cur !== "all") { cur = "all"; render(); }
+  };
+  window.addEventListener("hashchange", show);
+  show();
 }
 </script>
 </body>
