@@ -29,7 +29,7 @@ Language: Hebrew, first person, feminine.
 ## Closing / contact
 רוצים לעבוד יחד? שלחו לי הודעה בוואטסאפ ונקבע שיחה קצרה.
 
-- וואטסאפ: [NEEDS INFO: מספר טלפון]
+- וואטסאפ / טלפון: 055-886-2627 (https://wa.me/972558862627)
 - מייל: shakedparshani@gmail.com
 - אינסטגרם / טיקטוק: shakedsa
 
