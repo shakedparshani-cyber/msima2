@@ -20,4 +20,15 @@ Rules:
 
 ---
 ## Videos
-(empty: run /intake with your messy list)
+
+## מנעול חכם – קונטרול
+- **Link / file:** https://www.instagram.com/reel/Dfunu5FIH0M/
+- **Field / industry:** בית חכם / מנעולים חכמים [לאשר]
+- **Video type:** Reel, סרטון מוצר הומוריסטי עם הסבר על המוצר
+- **Made for:** קונטרול
+- **Purpose:** [NEEDS INFO]
+- **What is in it:** קריאייטיב חכם והומוריסטי, עם הסבר על המנעול החכם.
+- **Real results:** 4,669 צפיות (מקור: שקד, בצ'אט)
+- **Can I name the client publicly?** [NEEDS INFO]
+- **Strength (1-5):** [NEEDS INFO]
+- **Notes:**

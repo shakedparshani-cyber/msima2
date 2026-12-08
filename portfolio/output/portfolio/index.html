@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>שקד סלטר – תיק עבודות</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karantina:wght@700&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a creator's showreel, playful and confident
+   IDEA a wall of vertical reels, each one a phone you can press play on
+   PICTURE the lead reel in a large phone frame, beside the name
+   COLOUR tomato red field, deep ink, sunny yellow for play and the ask
+   TYPE Karantina (condensed Hebrew display) + Rubik
+   LAYOUT laptop: name and bio right, phone left; phone: name, phone, bio */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15101d);--ink:light-dark(#1b1530,#f4f0fa);--soft:light-dark(#5b5470,#b9b0c9);--hot:light-dark(#ff4b2b,#e23a1c);--sun:#ffd400;--card:light-dark(#f6f3f9,#211a2c);--line:light-dark(#e4dfeb,#342b42)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Rubik,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Karantina,Rubik,sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.hero{background:var(--hot);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(76px,12vw,148px);letter-spacing:-.01em}
+.role{font-size:clamp(19px,2.2vw,24px);font-weight:500;margin-top:8px}
+.bio{margin-top:24px;display:grid;gap:14px;max-width:58ch}
+.bio p:first-child{font-size:clamp(18px,1.9vw,21px);font-weight:700}
+.fields{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;padding:0;list-style:none}
+.fields li{background:rgb(255 255 255 / .16);border:1px solid rgb(255 255 255 / .35);border-radius:999px;padding:6px 14px;font-size:15px}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:28px;background:var(--sun);color:#1b1530;font-weight:700;text-decoration:none;border-radius:999px;padding:12px 24px;min-height:48px;font-size:17px}
+.cta:hover{filter:brightness(1.05)}
+.cta:focus-visible,.play:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.stage{display:grid;justify-items:center;gap:16px}
+.phone{width:min(300px,100%);aspect-ratio:9/19;background:#111;border-radius:42px;padding:12px;box-shadow:0 0 0 2px #2a2a2a inset,18px 22px 0 rgb(0 0 0 / .18);position:relative}
+.phone::before{content:"";position:absolute;top:20px;left:50%;translate:-50% 0;width:34%;height:22px;background:#111;border-radius:0 0 14px 14px;z-index:2}
+.screen{width:100%;height:100%;border-radius:32px;overflow:hidden;background:#000;position:relative}
+.screen video{width:100%;height:100%;object-fit:cover;display:block}
+.poster{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:14px;background:linear-gradient(160deg,#3a2350,#1b1530 70%);color:#fff;text-align:center;padding:24px}
+.play{width:84px;height:84px;border-radius:50%;background:var(--sun);display:grid;place-items:center;border:0}
+.play svg{width:34px;height:34px;margin-inline-start:6px}
+.poster small{font-size:14px;opacity:.8}
+.cap{text-align:center;color:#fff;max-width:300px}
+.cap h3{font-size:34px}
+.cap .type{font-size:15px;opacity:.9}
+.cap .res{display:inline-block;margin-top:8px;background:#1b1530;color:var(--sun);font-weight:700;border-radius:999px;padding:4px 14px;font-size:15px;white-space:nowrap}
+.cap .what{font-size:15px;margin-top:8px}
+h2{font-size:clamp(44px,6vw,64px)}
+.sub{color:var(--soft);margin-top:6px}
+.reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:32px;margin-top:32px}
+.reel{display:grid;gap:12px;justify-items:center}
+.reel .phone{width:min(240px,100%)}
+.reel .cap{color:var(--ink)}
+.reel .cap .res{background:var(--hot);color:#fff}
+.steps{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;position:relative}
+.steps::before{content:"";position:absolute;top:22px;inset-inline:22px;height:4px;background:var(--hot);border-radius:2px}
+.steps li{position:relative;display:grid;gap:8px;align-content:start}
+.dot{width:48px;height:48px;border-radius:50%;background:var(--bg);border:4px solid var(--hot);display:grid;place-items:center;position:relative}
+.dot svg{width:22px;height:22px;stroke:var(--hot);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.steps h3{font-size:30px}
+.steps p{color:var(--soft);font-size:16px}
+.turn{margin-top:32px;display:inline-flex;gap:10px;align-items:baseline;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 20px;flex-wrap:wrap}
+.turn b{font-family:Karantina,Rubik,sans-serif;font-size:36px;line-height:1;color:var(--hot);white-space:nowrap}
+.close{background:#1b1530;color:#fff}
+.close .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:center}
+.close h2{font-size:clamp(48px,7vw,84px)}
+.contacts{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.contacts li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid rgb(255 255 255 / .18);padding-bottom:12px;flex-wrap:wrap}
+.contacts span{opacity:.7}
+.contacts a,.contacts b{font-weight:500;direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}
+.missing{background:var(--sun);color:#1b1530;border-radius:6px;padding:2px 8px;font-size:14px;font-weight:700}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}.steps::before{display:none}}
+@media(max-width:720px){.hero .wrap,.close .wrap{grid-template-columns:minmax(0,1fr)}.stage{order:2}.hero .intro{display:contents}.hero h1{order:0}.role{order:1}.bio,.fields,.cta{order:3}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}.phone{width:min(260px,100%)}}
+@media(prefers-reduced-motion:no-preference){.play{transition:transform .2s}.play:hover{transform:scale(1.08)}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap">
+    <div class="intro">
+      <h1>שקד סלטר</h1>
+      <p class="role">שחקנית, יוצרת תוכן (UGC) ומנהלת סושיאל</p>
+      <div class="bio">
+        <p>אני מביאה לעסקים קריאייטיב מקורי וניסיון אמיתי במשחק, בימוי וכתיבה (מכללת ספיר).</p>
+        <p>אני ממציאה רעיון מאפס, כותבת תסריט, משחקת דמויות ורגעים מהיומיום ועורכת בקצב מהיר שתופס את תשומת הלב כבר בשנייה הראשונה.</p>
+      </div>
+      <ul class="fields">
+        <li>לייף-סטייל ושינה</li><li>ביוטי ותכשיטים</li><li>קולינריה וקמעונאות</li><li>אופנה ועסקים מקומיים</li><li>מוצרים חכמים לבית</li>
+      </ul>
+      <a class="cta" href="#contact">בואו נדבר</a>
+    </div>
+    <div class="stage" id="lead"></div>
+  </div>
+</header>
+
+<section class="band" id="more" hidden>
+  <div class="wrap">
+    <h2>עוד עבודות</h2>
+    <p class="sub">לחצו פליי על כל סרטון.</p>
+    <div class="reels" id="reels"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>איך אני עובדת</h2>
+    <ol class="steps">
+      <li><span class="dot"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span><h3>שיחת היכרות</h3><p>מגדירים יחד מה צריך, ואני מביאה רעיונות לתסריט ולפתיחה.</p></li>
+      <li><span class="dot"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="13" height="10" rx="2"/><path d="M16 11l5-3v8l-5-3"/></svg></span><h3>יום צילום</h3><p>אחרי שסוגרים על הרעיון, מצלמים אצלי בבית או בעסק שלכם.</p></li>
+      <li><span class="dot"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.5L20 18M8.5 16.5L20 6"/></svg></span><h3>עריכה</h3><p>כתוביות, סאונד והתאמה לכל פלטפורמה. עורכת ב-CapCut Pro.</p></li>
+      <li><span class="dot"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5l2 2M20 12a8 8 0 0 1-14 5l-2-2M20 4v5h-5M4 20v-5h5"/></svg></span><h3>תיקונים</h3><p>עד 2 סבבים, כלולים.</p></li>
+    </ol>
+    <p class="turn">הסרטון מוכן תוך <b>3–5 ימי עסקים</b> מהצילום או מקבלת המוצר.</p>
+  </div>
+</section>
+
+<footer class="band close" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>רוצים לעבוד יחד?</h2>
+      <p style="margin-top:12px;font-size:19px">שלחו לי הודעה בוואטסאפ ונקבע שיחה קצרה.</p>
+    </div>
+    <ul class="contacts">
+      <li><span>וואטסאפ</span><b class="missing">NEEDS INFO: מספר טלפון</b></li>
+      <li><span>מייל</span><a href="mailto:shakedparshani@gmail.com">shakedparshani@gmail.com</a></li>
+      <li><span>אינסטגרם</span><a href="https://www.instagram.com/shakedsa/">@shakedsa</a></li>
+      <li><span>טיקטוק</span><a href="https://www.tiktok.com/@shakedsa">@shakedsa</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+{
+  // Videos from videos/library.md. src: the MP4 served beside this page (empty until the file is added).
+  // Client names stay out until "Can I name the client publicly" is yes in the library.
+  const videos = [
+    { title: "מנעול חכם", type: "ריל מוצר הומוריסטי", what: "קריאייטיב חכם ומצחיק, עם הסבר על המוצר.", res: "4,669 צפיות", src: "" }
+  ];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  const playIcon = '<svg viewBox="0 0 24 24" fill="#1b1530"><path d="M6 4l14 8-14 8z"/></svg>';
+  const screen = v => v.src
+    ? `<video src="${esc(v.src)}" controls playsinline preload="metadata"></video>`
+    : `<div class="poster"><span class="play" aria-hidden="true">${playIcon}</span><small>קובץ הווידאו יתווסף כאן</small></div>`;
+  const card = v => `<div class="phone"><div class="screen">${screen(v)}</div></div>
+    <div class="cap"><h3>${esc(v.title)}</h3><p class="type">${esc(v.type)}</p>${v.what ? `<p class="what">${esc(v.what)}</p>` : ""}${v.res ? `<span class="res">${esc(v.res)}</span>` : ""}</div>`;
+  document.getElementById("lead").innerHTML = card(videos[0]);
+  const rest = videos.slice(1);
+  if (rest.length) {
+    document.getElementById("reels").innerHTML = rest.map(v => `<article class="reel">${card(v)}</article>`).join("");
+    document.getElementById("more").hidden = false;
+  }
+}
+</script>
+</body>
+</html>
