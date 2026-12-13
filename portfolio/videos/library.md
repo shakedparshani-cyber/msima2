@@ -84,16 +84,16 @@ Rules:
 - **Notes:** 16 שניות, לאורך.
 
 ## בונדו – חבילה שמחכה לי
-- **Link / file:** [NEEDS INFO: קובץ קטן מ-32MB. הקובץ ששלחה, Downloads\F69A0612….MP4, שוקל 56.7MB (1080×1920)]
+- **Link / file:** output/portfolio/media/bondo2.mp4 (26 שניות, לאורך. כווץ עם ffmpeg מ-56.7MB ל-7.9MB)
 - **Field / industry:** אופנה ועסקים מקומיים
 - **Video type:** ריל מוצר – אופנה
 - **Made for:** בונדו
 - **Purpose:** [NEEDS INFO]
-- **What is in it:** [NEEDS INFO]
+- **What is in it:** שקד חוזרת מטיול עם תרמיל, במעלית. כיתוב על המסך: "POV חזרת מטיול גדול אבל חיכתה לך חבילה".
 - **Real results:** [NEEDS INFO]
 - **Can I name the client publicly?** yes (שקד נתנה את השם לכותרת, בצ'אט)
 - **Strength (1-5):** [NEEDS INFO]
-- **Notes:** 25 שניות, לאורך. לא בתיק כרגע: הקובץ כבד מדי, ושקד בחרה לדלג (13.12.2026).
+- **Notes:**
 
 ## רעיונות לתמונות זוגיות בספוט יפה
 - **Link / file:** output/portfolio/media/couple.mp4 (33 שניות, לאורך, הורד מאינסטגרם)
