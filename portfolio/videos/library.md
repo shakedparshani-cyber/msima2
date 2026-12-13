@@ -118,3 +118,27 @@ Rules:
 - **Can I name the client publicly?** yes (שקד נתנה את השם לכותרת, בצ'אט)
 - **Strength (1-5):** [NEEDS INFO]
 - **Notes:**
+
+## חתונה – יעל ואיתי
+- **Link / file:** output/portfolio/media/wedding1.mp4 (45 שניות, לאורך)
+- **Field / industry:** סושיאל כלות
+- **Video type:** סושיאל כלות – ריל מהחתונה
+- **Made for:** יעל ואיתי (הזוג)
+- **Purpose:** [NEEDS INFO]
+- **What is in it:** כלה וחתן בשדה בשקיעה, עם הכיתוב "Wedding". קטעים של הכלה מתארגנת.
+- **Real results:** 2,800 צפיות (מקור: שקד, בצ'אט)
+- **Can I name the client publicly?** yes (שקד נתנה את השמות לכותרת, בצ'אט)
+- **Strength (1-5):** [NEEDS INFO]
+- **Notes:** מוצג בעמוד הכלות בלבד, לא בעבודות לעסקים.
+
+## הכירו אותי – סושיאל כלות
+- **Link / file:** output/portfolio/media/wedding2.mp4 (32 שניות, לאורך)
+- **Field / industry:** סושיאל כלות
+- **Video type:** סושיאל כלות – ריל
+- **Made for:** [NEEDS INFO: פרויקט אישי / קידום השירות?]
+- **Purpose:** [NEEDS INFO]
+- **What is in it:** שקד מצלמת סלפי במראה בשמלה ורודה, עם תיק מצלמה, ואפקט אש. כיתוב על המסך: "אני שקד".
+- **Real results:** 7,900 צפיות (מקור: שקד, בצ'אט)
+- **Can I name the client publicly?** [NEEDS INFO]
+- **Strength (1-5):** [NEEDS INFO]
+- **Notes:** מוצג בעמוד הכלות בלבד.

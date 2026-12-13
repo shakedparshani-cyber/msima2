@@ -195,7 +195,8 @@ body.brides .close{background:var(--cream2)}
   <section class="band bwork">
     <div class="wrap">
       <h2>מהחתונות</h2>
-      <div class="empty">סרטונים מחתונות יתווספו כאן.</div>
+      <div class="reels" id="breels"></div>
+      <div class="empty" id="bnone">סרטונים מחתונות יתווספו כאן.</div>
     </div>
   </section>
 </div>
@@ -228,7 +229,9 @@ body.brides .close{background:var(--cream2)}
     { title: "נעלי מלודי – מוקסין", field: "fashion", type: "ריל מוצר – אופנה", res: "6,449+ צפיות", src: "media/shoes.mp4", poster: "media/shoes.jpg", wide: true },
     { title: "בונדו – בייסיק ליציאות", field: "fashion", type: "ריל מוצר – אופנה", res: "4,820+ צפיות", src: "media/bondo.mp4", poster: "media/bondo.jpg" },
     { title: "מנעול חכם", field: "home", type: "ריל מוצר – הומוריסטי", res: "4,669+ צפיות", src: "media/lock.mp4", poster: "media/lock.jpg" },
-    { title: "בונדו – חבילה שמחכה לי", field: "fashion", type: "ריל מוצר – אופנה", res: "", src: "media/bondo2.mp4", poster: "media/bondo2.jpg" }
+    { title: "בונדו – חבילה שמחכה לי", field: "fashion", type: "ריל מוצר – אופנה", res: "", src: "media/bondo2.mp4", poster: "media/bondo2.jpg" },
+    { title: "הכירו אותי", field: "wedding", type: "סושיאל כלות – ריל", res: "7,900+ צפיות", src: "media/wedding2.mp4", poster: "media/wedding2.jpg" },
+    { title: "חתונה – יעל ואיתי", field: "wedding", type: "סושיאל כלות – ריל מהחתונה", res: "2,800+ צפיות", src: "media/wedding1.mp4", poster: "media/wedding1.jpg" }
   ];
   // Each id is also a link: add #beauty (etc.) to the page address to open it already filtered.
   const fields = [
@@ -257,12 +260,15 @@ body.brides .close{background:var(--cream2)}
     fields.filter(f => count(f.id)).map(f => `<a class="chip" href="#${f.id}" data-f="${f.id}">${esc(f.name)}</a>`).join("");
   let cur = "all";
   const render = () => {
-    const list = cur === "all" ? videos : videos.filter(v => v.field === cur);
+    const list = cur === "all" ? videos.filter(v => v.field !== "wedding") : videos.filter(v => v.field === cur);
     reels.innerHTML = list.map(card).join("");
     none.hidden = list.length > 0;
     for (const c of chips.children) c.setAttribute("aria-current", c.dataset.f === cur ? "true" : "false");
   };
   render();
+  const wed = videos.filter(v => v.field === "wedding");
+  document.getElementById("breels").innerHTML = wed.map(card).join("");
+  document.getElementById("bnone").hidden = wed.length > 0;
 
   // #brides shows the cream brides page; #contact keeps whichever page is open.
   const biz = document.getElementById("biz"), brides = document.getElementById("brides");
