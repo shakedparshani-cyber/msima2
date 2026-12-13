@@ -34,7 +34,19 @@ Rules:
 - **Strength (1-5):** [NEEDS INFO]
 - **Notes:**
 
-## נעליים – מלודי
+## נעלי מלודי – פאשניסטה
+- **Link / file:** output/portfolio/media/shoes2.mp4 (34 שניות, לאורך)
+- **Field / industry:** אופנה ולייף-סטייל
+- **Video type:** ריל מוצר – אופנה
+- **Made for:** מלודי
+- **Purpose:** [NEEDS INFO]
+- **What is in it:** סרטון לנעליים של מלודי. בפריים הפותח שקד מדברת למצלמה בסלון. [NEEDS INFO: מה עוד רואים בסרטון]
+- **Real results:** 96K צפיות (מקור: שקד, בצ'אט)
+- **Can I name the client publicly?** yes (שקד נתנה את השם לכותרת, בצ'אט)
+- **Strength (1-5):** [NEEDS INFO]
+- **Notes:**
+
+## נעלי מלודי – מוקסין
 - **Link / file:** output/portfolio/media/shoes.mp4 (23 שניות, לרוחב)
 - **Field / industry:** אופנה ולייף-סטייל
 - **Video type:** ריל מוצר – אופנה
@@ -42,7 +54,7 @@ Rules:
 - **Purpose:** [NEEDS INFO]
 - **What is in it:** סרטון לנעליים של מלודי. [NEEDS INFO: מה רואים בסרטון]
 - **Real results:** 6,449 צפיות (מקור: שקד, בצ'אט)
-- **Can I name the client publicly?** [NEEDS INFO]
+- **Can I name the client publicly?** yes (שקד נתנה את השם לכותרת, בצ'אט)
 - **Strength (1-5):** [NEEDS INFO]
 - **Notes:**
 
