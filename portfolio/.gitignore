@@ -1,5 +1,3 @@
-# Video files stay local and in the published portfolio, not in git
-*.mp4
-*.MP4
+# Original phone recordings stay local. Compressed portfolio videos (output/portfolio/media/*.mp4) are committed so GitHub Pages can play them.
 *.mov
 *.MOV
