@@ -106,3 +106,15 @@ Rules:
 - **Can I name the client publicly?** לא רלוונטי (פרויקט אישי)
 - **Strength (1-5):** [NEEDS INFO]
 - **Notes:**
+
+## דוקטור גב – 1+1 על הכריות
+- **Link / file:** output/portfolio/media/sleep.mp4 (35 שניות, לאורך. הקלטת מסך מאינסטגרם, נחתכה ונדחסה. כפתורי אינסטגרם ושם החשבון drgav_israel נראים על הסרטון)
+- **Field / industry:** לייף-סטייל ושינה
+- **Video type:** ריל מוצר – שינה
+- **Made for:** דוקטור גב (חשבון drgav_israel)
+- **Purpose:** [NEEDS INFO]
+- **What is in it:** שקד ובן זוג במיטה, ושקד פותחת קופסה של כרית. כיתוב על המסך: "ממש אין צורך לתחמן".
+- **Real results:** 13K צפיות (מקור: שקד, בצ'אט)
+- **Can I name the client publicly?** yes (שקד נתנה את השם לכותרת, בצ'אט)
+- **Strength (1-5):** [NEEDS INFO]
+- **Notes:**
