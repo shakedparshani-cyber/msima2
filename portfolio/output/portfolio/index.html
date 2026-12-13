@@ -109,6 +109,16 @@ body.brides .close{background:var(--cream2)}
 .bhead p{max-width:52ch;font-size:19px}
 .brides .missing{display:inline-block;margin-top:6px}
 .bwork{border-top:1px solid #d9cba8}
+.bfacts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;width:100%;max-width:1000px;margin-top:10px}
+@media(max-width:900px){.bfacts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.bfacts div{border:2px solid var(--ink);border-radius:24px;padding:16px 14px;display:grid;gap:4px;background:rgb(255 255 255 / .45)}
+.bfacts b{font:italic 400 clamp(24px,3vw,34px)/1.1 "Bodoni Moda",Heebo,serif;white-space:nowrap}
+.bfacts span{font-size:15px;color:#5a4d33}
+.brides .dot{background:var(--cream)}
+.terms{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:0;max-width:760px}
+.terms li{padding:14px 0 14px 0;border-bottom:1px solid #d9cba8;padding-inline-start:28px;position:relative}
+.terms li::before{content:"";position:absolute;inset-inline-start:4px;top:24px;width:10px;height:10px;border-radius:50%;border:2px solid var(--ink)}
+@media(max-width:600px){.bfacts{grid-template-columns:minmax(0,1fr)}}
 .empty{margin-top:28px;border:2px dashed #b9a777;border-radius:28px;padding:40px 24px;text-align:center;color:#6b5d3c}
 @media(max-width:720px){.choose{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:no-preference){.opt{transition:translate .2s}}
@@ -177,7 +187,7 @@ body.brides .close{background:var(--cream2)}
       <li><span class="dot"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.5L20 18M8.5 16.5L20 6"/></svg></span><h3>עריכה</h3><p>כתוביות, סאונד והתאמה לכל פלטפורמה. עורכת ב-CapCut Pro.</p></li>
       <li><span class="dot"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5l2 2M20 12a8 8 0 0 1-14 5l-2-2M20 4v5h-5M4 20v-5h5"/></svg></span><h3>תיקונים</h3><p>עד 2 סבבים, כלולים.</p></li>
     </ol>
-    <p class="turn">הסרטון מוכן תוך <b>3–5 ימי עסקים</b> מהצילום או מקבלת המוצר.</p>
+    <p class="turn">הסרטון מוכן תוך <b><bdi dir="ltr">3–5</bdi> ימי עסקים</b> מהצילום או מקבלת המוצר.</p>
   </div>
 </section>
 </div>
@@ -188,8 +198,13 @@ body.brides .close{background:var(--cream2)}
       <a class="back" href="#biz">→ חזרה לתיק העבודות</a>
       <h1>סושיאל כלות</h1>
       <span class="en">by Shaked Salter</span>
-      <p>תוכן לסושיאל מהיום הגדול.</p>
-      <span class="missing">NEEDS INFO: מה כלול בשירות ואיך הוא עובד</span>
+      <p>אני מגיעה ליום שלם, נמצאת איתכם מההתארגנות ועד הריקודים, ומצלמת את כל הרגעים החשובים, המרגשים והשמחים. אני באה לעשות כיף ולשמור בטלפון שלך את הזיכרונות הכי משמעותיים מהיום שלך.</p>
+      <div class="bfacts">
+        <div><b><bdi dir="ltr">12:00–22:30</bdi></b><span>יום שלם, לפי הלו״ז של הכלה</span></div>
+        <div><b>3 סרטונים</b><span>ערוכים לאינסטגרם שלך</span></div>
+        <div><b>כל החומרים</b><span>הלא ערוכים, כבר בסוף היום</span></div>
+        <div><b>2,500 ₪</b><span>החבילה המלאה</span></div>
+      </div>
     </div>
   </header>
   <section class="band bwork">
@@ -197,6 +212,27 @@ body.brides .close{background:var(--cream2)}
       <h2>מהחתונות</h2>
       <div class="reels" id="breels"></div>
       <div class="empty" id="bnone">סרטונים מחתונות יתווספו כאן.</div>
+    </div>
+  </section>
+  <section class="band bwork">
+    <div class="wrap">
+      <h2>איך זה עובד</h2>
+      <ol class="steps">
+        <li><span class="dot"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 11l5-3v8l-5-3"/></svg></span><h3>פגישת זום</h3><p>לפני החתונה סוגרות יחד את הסגנון והרעיונות לסרטונים. למשל: סרטון טרנדי, סרטון מפגש וסרטון סיכום אירוע.</p></li>
+        <li><span class="dot"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></span><h3>יום החתונה</h3><p>מגיעה ב-12:00 ונשארת עד 22:30, לפי הלו״ז של הכלה. מההתארגנות ועד הריקודים.</p></li>
+        <li><span class="dot"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span><h3>בסוף היום</h3><p>הכלה מקבלת את כל הסרטונים הלא ערוכים מהיום שלה.</p></li>
+        <li><span class="dot"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><h3><bdi dir="ltr">2–5</bdi> ימי עסקים</h3><p>3 סרטוני סושיאל ערוכים, מוכנים לאינסטגרם שלך.</p></li>
+      </ol>
+    </div>
+  </section>
+  <section class="band bwork">
+    <div class="wrap">
+      <h2>חשוב לדעת</h2>
+      <ul class="terms">
+        <li>ביטול בשבוע שלפני החתונה מחייב תשלום של 50%, למעט מקרים חריגים.</li>
+        <li>אם אני נאלצת לבטל, אני דואגת למחליפה.</li>
+        <li>אני רשאית להשתמש בחומרים מהיום לשיווק אישי.</li>
+      </ul>
     </div>
   </section>
 </div>
