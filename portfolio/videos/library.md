@@ -3,6 +3,7 @@ Rules:
 - Empty fields stay [NEEDS INFO]. Never guess.
 - "Real results" holds only numbers or quotes I gave, with their source.
 - Check "Can I name the client publicly" before using any client name.
+- View counts on the page show "+" after the number (e.g. 4,820+), since views only grow. The library keeps the exact number given.
 - Portfolio caption under each video = title + video type only, e.g. "ריל מוצר – הומוריסטי". No praise or adjectives about the work (smart, funny, creative); the viewer judges.
 
 ## Entry template (copy per video)
@@ -66,6 +67,42 @@ Rules:
 - **Purpose:** [NEEDS INFO]
 - **What is in it:** סרטון הומור: שקד ובעלה מחפשים בית.
 - **Real results:** 7,137 צפיות (מקור: שקד, בצ'אט)
+- **Can I name the client publicly?** לא רלוונטי (פרויקט אישי)
+- **Strength (1-5):** [NEEDS INFO]
+- **Notes:**
+
+## בונדו – בייסיק ליציאות
+- **Link / file:** output/portfolio/media/bondo.mp4 (16 שניות, לאורך, הורד מאינסטגרם)
+- **Field / industry:** אופנה ועסקים מקומיים
+- **Video type:** ריל מוצר – אופנה
+- **Made for:** בונדו
+- **Purpose:** [NEEDS INFO]
+- **What is in it:** [NEEDS INFO]
+- **Real results:** 4,820 צפיות (מקור: שקד, בצ'אט)
+- **Can I name the client publicly?** yes (שקד נתנה את השם לכותרת, בצ'אט)
+- **Strength (1-5):** [NEEDS INFO]
+- **Notes:** 16 שניות, לאורך.
+
+## בונדו – חבילה שמחכה לי
+- **Link / file:** [NEEDS INFO: קובץ קטן מ-32MB. הקובץ ששלחה, Downloads\F69A0612….MP4, שוקל 56.7MB (1080×1920)]
+- **Field / industry:** אופנה ועסקים מקומיים
+- **Video type:** ריל מוצר – אופנה
+- **Made for:** בונדו
+- **Purpose:** [NEEDS INFO]
+- **What is in it:** [NEEDS INFO]
+- **Real results:** [NEEDS INFO]
+- **Can I name the client publicly?** yes (שקד נתנה את השם לכותרת, בצ'אט)
+- **Strength (1-5):** [NEEDS INFO]
+- **Notes:** 25 שניות, לאורך. לא בתיק כרגע: הקובץ כבד מדי, ושקד בחרה לדלג (13.12.2026).
+
+## רעיונות לתמונות זוגיות בספוט יפה
+- **Link / file:** output/portfolio/media/couple.mp4 (33 שניות, לאורך, הורד מאינסטגרם)
+- **Field / industry:** חיים אישיים (חיי היום-יום)
+- **Video type:** ריל – טיפים לצילום
+- **Made for:** פרויקט אישי
+- **Purpose:** [NEEDS INFO]
+- **What is in it:** שקד ובעלה בנוף ירוק עם עצי דקל. כיתוב על המסך: "רעיונות לתמונות זוגיות" ו"שמרו לספוט הבא שתהיו".
+- **Real results:** 9,115 צפיות (מקור: שקד, בצ'אט)
 - **Can I name the client publicly?** לא רלוונטי (פרויקט אישי)
 - **Strength (1-5):** [NEEDS INFO]
 - **Notes:**
